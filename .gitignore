@@ -1,0 +1,18 @@
+# Môi trường ảo
+.venv/
+venv/
+env/
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Biến môi trường & log
+.env
+.env.*
+*.log
+
+# File hệ điều hành
+.DS_Store
+Thumbs.db
