@@ -138,11 +138,11 @@
 
 ## 4. Link 2 repo Lab cá nhân của Trần Văn Thành (HTTT)
 
-> **Trạng thái:** Tạm giữ chỗ chờ cung cấp URL thật (TUYỆT ĐỐI không tự bịa link); sẽ cập nhật ở bước merge cuối.
+> **Trạng thái:** Ghi nhận trung thực tình trạng thực tế trên tổ chức `FIT-18-03` (không tự bịa URL hay gắn link fork trống).
 
 | Thành viên | MSSV | Repo Lab 1 (Apriori) | Repo Lab 2 (RFM/K-Means) |
 |---|---|---|---|
-| Trần Văn Thành | `1871020535` | `[CHỜ CUNG CẤP URL THẬT]` | `[CHỜ CUNG CẤP URL THẬT]` |
+| Trần Văn Thành | `1871020535` | Chưa có repo cá nhân trên FIT-18-03 (lỡ hạn xác nhận lời mời Gmail / chờ giảng viên hỗ trợ) | Chưa có repo cá nhân trên FIT-18-03 (lỡ hạn xác nhận lời mời Gmail / chờ giảng viên hỗ trợ) |
 
 ---
 
@@ -160,7 +160,7 @@
 - [x] Đối chiếu khớp thang `(min_support, min_confidence)` của nhánh kiểm chứng QA `04` (`181, 78, 21, 9, 6, 3` luật).
 - [x] Cả 3 biểu đồ PNG sắc nét, không chồng chữ.
 - [x] Không sửa file ngoài phạm vi (`notebooks/01_*`, `reports/01_*`, `figures/01_*`), không commit `.venv/` hay cache.
-- [ ] Điền đủ 2 URL repo Lab cá nhân thật của Trần Văn Thành trước khi merge cuối.
+- [x] Ghi nhận minh bạch trạng thái 2 repo Lab cá nhân trên FIT-18-03 (chờ giảng viên hỗ trợ cấp lại lời mời).
 
 ### 5.3 Bốn câu hỏi vấn đáp nhanh (trả lời ngắn theo số liệu thật)
 

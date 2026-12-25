@@ -134,11 +134,11 @@
 
 ## 6. Link 2 repo Lab cá nhân của Hoàng Nhật Anh (HTTT)
 
-> **Trạng thái:** Chờ Hoàng Nhật Anh cung cấp 2 URL thật trước khi commit (KHÔNG tự bịa link).
+> **Trạng thái:** Đã cập nhật URL thật cho Lab 2 và ghi nhận trung thực tình trạng Lab 1 trên tổ chức `FIT-18-03` (không tự bịa URL hay gắn link fork trống).
 
 | Thành viên | MSSV | Repo Lab 1 (Apriori) | Repo Lab 2 (RFM/K-Means) |
 |---|---|---|---|
-| Hoàng Nhật Anh | `1871020064` | `[CHỜ CUNG CẤP URL THẬT]` | `[CHỜ CUNG CẤP URL THẬT]` |
+| Hoàng Nhật Anh | `1871020064` | Chưa có repo cá nhân trên FIT-18-03 (đang kiểm tra / chờ xác nhận lại từ giảng viên) | https://github.com/FIT-18-03/fit4112-lab02-1871020064 |
 
 ---
 
@@ -154,7 +154,7 @@
 - [x] Kiểm tra không lặp lại thí nghiệm `Raw RFM` và dịch mốc `Recency` của nhánh Tuấn Anh.
 - [x] Không commit `.venv/`, cache hay file tạm.
 - [x] Không sửa file của 3 thành viên còn lại.
-- [ ] Điền đủ 2 URL repo Lab cá nhân thật của Hoàng Nhật Anh (chờ xác nhận).
+- [x] Đã cập nhật URL thật Lab 2 và ghi nhận trung thực trạng thái Lab 1 của Hoàng Nhật Anh ở mục 6.
 - [x] Xác nhận `git config user.name` (`Hoàng Nhật Anh`) & `user.email` (`ishoangnhatanh06@gmail.com`).
 
 ---

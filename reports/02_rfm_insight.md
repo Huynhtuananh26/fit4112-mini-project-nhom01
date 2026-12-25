@@ -163,8 +163,8 @@ Dù dữ liệu thô cho Silhouette cao hơn (`0,8897` tại `k=4`, `0,9135` t�
 
 | STT | Nội dung | URL Repository GitHub cá nhân |
 |---:|---|---|
-| 1 | Lab 1 — Apriori (Luật kết hợp) | `[Thành viên tự điền link repo thật]` |
-| 2 | Lab 2 — RFM / K-Means (Phân cụm khách hàng) | `[Thành viên tự điền link repo thật]` |
+| 1 | Lab 1 — Apriori (Luật kết hợp) | https://github.com/FIT-18-03/fit4112-lab01-1871020060 |
+| 2 | Lab 2 — RFM / K-Means (Phân cụm khách hàng) | https://github.com/FIT-18-03/fit4112-lab02-1871020060 |
 
 ---
 
@@ -186,7 +186,7 @@ Dù dữ liệu thô cho Silhouette cao hơn (`0,8897` tại `k=4`, `0,9135` t�
 - [x] Không commit `.venv/`, cache hay file ngoài phạm vi `02_*`.
 - [x] Khảo sát đủ `k = 2, 3, 4` và kiểm tra thêm `k = 5` với cùng `random_state=42`, `n_init=10`.
 - [x] Ghi rõ lý do dùng `nunique(InvoiceNo)`, vai trò `log1p + StandardScaler`, nhãn số cụm không có thứ bậc, và lưu ý K-Means chạy trên không gian 3D.
-- [ ] Cập nhật 2 URL thật repo Lab 1 & Lab 2 của Hoàng Đức Anh ở mục 4 trước khi nộp chính thức.
+- [x] Đã cập nhật đủ 2 URL thật repo Lab 1 & Lab 2 của Hoàng Đức Anh ở mục 4.
 
 ### 5.3 Bốn câu hỏi vấn đáp nhanh (kèm trả lời ngắn theo đúng số liệu)
 

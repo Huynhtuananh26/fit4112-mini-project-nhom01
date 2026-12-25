@@ -159,9 +159,9 @@ Kiểm chứng độc lập từ [`notebooks/04_validation_checks.ipynb`](notebo
 | Thành viên | MSSV | GitHub | Repo Lab 1 (Apriori) | Repo Lab 2 (RFM/K-Means) |
 |---|---|---|---|---|
 | Huỳnh Tuấn Anh | `1871020057` | `Huynhtuananh26` | https://github.com/FIT-18-03/fit4112-lab01-1871020057 | https://github.com/FIT-18-03/fit4112-lab02-1871020057 |
-| Trần Văn Thành | `1871020535` | `t18gaming1234ok-boop` | `[CHỜ CUNG CẤP URL THẬT]` | `[CHỜ CUNG CẤP URL THẬT]` |
-| Hoàng Đức Anh | `1871020060` | `HoangDucAnh21` | `[CHỜ CUNG CẤP URL THẬT]` | `[CHỜ CUNG CẤP URL THẬT]` |
-| Hoàng Nhật Anh | `1871020064` | `ishoangnhatanh06-pixel` | `[CHỜ CUNG CẤP URL THẬT]` | `[CHỜ CUNG CẤP URL THẬT]` |
+| Hoàng Đức Anh | `1871020060` | `HoangDucAnh21` | https://github.com/FIT-18-03/fit4112-lab01-1871020060 | https://github.com/FIT-18-03/fit4112-lab02-1871020060 |
+| Hoàng Nhật Anh | `1871020064` | `ishoangnhatanh06-pixel` | Chưa có repo cá nhân trên FIT-18-03 (đang kiểm tra / chờ xác nhận lại từ giảng viên) | https://github.com/FIT-18-03/fit4112-lab02-1871020064 |
+| Trần Văn Thành | `1871020535` | `t18gaming1234ok-boop` | Chưa có repo cá nhân trên FIT-18-03 (lỡ hạn xác nhận lời mời Gmail / chờ giảng viên hỗ trợ) | Chưa có repo cá nhân trên FIT-18-03 (lỡ hạn xác nhận lời mời Gmail / chờ giảng viên hỗ trợ) |
 
 ---
 
